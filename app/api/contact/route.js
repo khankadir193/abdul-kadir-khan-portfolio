@@ -69,7 +69,7 @@ export async function POST(request) {
       // Use 'onboarding@resend.dev' for testing on Resend's shared domain.
       from: 'Portfolio Contact <onboarding@resend.dev>',
       to: 'abdulkadirk059@gmail.com',
-      reply_to: email,
+      replyTo: email,
       subject: `Portfolio contact from ${name}`,
       text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
     });

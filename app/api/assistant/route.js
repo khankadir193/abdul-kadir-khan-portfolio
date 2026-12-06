@@ -198,8 +198,9 @@ export async function POST(request) {
           content: question,
         },
       ],
-      temperature: 0.3,      // Low = factual, grounded responses
-      max_tokens: 512,       // Cost control
+      temperature: 0.3,            // Low = factual, grounded responses
+      max_completion_tokens: 1024, // Headroom for reasoning + visible answer
+      reasoning_effort: 'low',     // Prevent reasoning from exhausting output tokens
       top_p: 0.8,
     });
   } catch (err) {
