@@ -77,7 +77,7 @@ export default function ContactSection() {
 
       const data = await response.json();
 
-      if (data.success) {
+      if (response.ok && data.success) {
         setStatus('success');
         setServerMessage(data.message || "Message sent! I'll get back to you soon.");
         setFormData({ name: '', email: '', message: '' });

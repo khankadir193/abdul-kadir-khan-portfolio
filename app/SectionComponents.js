@@ -9,8 +9,12 @@ export const SectionTitle = ({ children, subtitle, ...props }) => (
   </div>
 );
 
-export const TechTag = ({ label, variant = 'outline' }) => (
-  <span className={`${styles.techTag} ${variant === 'accent' ? styles.accent : ''}`}>
+export const TechTag = ({ label, variant = 'outline', primary = false }) => (
+  <span
+    className={`${styles.techTag} ${
+      primary || variant === 'accent' ? styles.accent : ''
+    }`}
+  >
     {label}
   </span>
 );

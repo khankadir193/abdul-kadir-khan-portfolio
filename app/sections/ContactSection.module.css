@@ -7,17 +7,19 @@
 
 .infoCard,
 .formCard {
+  height: 100%;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: var(--space-3);
+  padding: 20px;
   display: flex;
   flex-direction: column;
   text-align: left;
+  box-shadow: var(--shadow-sm);
 }
 
 .infoCard {
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: var(--space-3);
 }
 
@@ -34,9 +36,10 @@
 }
 
 .cardNote {
-  font-size: 0.875rem;
+  font-size: var(--text-body);
   color: var(--muted);
-  line-height: 1.55;
+  line-height: 1.6;
+  max-width: 65ch;
 }
 
 .linkList {
@@ -86,6 +89,7 @@
 }
 
 .resumeBtn {
+  margin-top: auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -138,12 +142,13 @@
 .formInput::placeholder,
 .formTextarea::placeholder {
   color: var(--muted);
-  opacity: 0.7;
+  opacity: 1;
 }
 
-.formInput:focus,
-.formTextarea:focus {
-  outline: none;
+.formInput:focus-visible,
+.formTextarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
   border-color: var(--accent);
 }
 
@@ -153,7 +158,7 @@
 }
 
 .errorText {
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
   color: var(--error-text);
 }
 
@@ -168,11 +173,11 @@
   font-size: 0.875rem;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color 0.15s ease;
+  transition: background-color 0.16s ease, transform 0.16s ease;
 }
 
 .submitButton:hover:not(:disabled) {
-  background: var(--accent);
+  background: var(--accent-btn-hover);
 }
 
 .submitButton:disabled {

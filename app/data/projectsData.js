@@ -11,7 +11,8 @@ export const projectsData = [
       '5 reusable modules, including analytics, notifications, and AI-powered insights, with Recharts visualizations.',
     ],
     technologies: ['React.js', 'Redux Toolkit', 'React Query', 'Supabase'],
-    link: 'https://ai-dasboard.vercel.app/dashboard',
+    link: 'https://ai-dasboard.vercel.app/',
+    github: 'https://github.com/khankadir193/AI-dasboard',
     period: '2026',
   },
   {

@@ -4,6 +4,15 @@ import MotionSection from '../components/MotionSection';
 import { skillsData } from '../data/skillsData';
 import styles from './SkillsSection.module.css';
 
+const PRIMARY_SKILLS = new Set([
+  'React.js',
+  'Next.js',
+  'TypeScript',
+  'JavaScript (ES6+)',
+  'Node.js',
+  'PostgreSQL',
+]);
+
 const SKILL_CATEGORIES = [
   { title: 'Frontend', skills: skillsData.frontend.slice(0, 8), Icon: Code2 },
   { title: 'Backend', skills: skillsData.backend.slice(0, 8), Icon: Server },
@@ -25,19 +34,25 @@ export default function SkillsSection() {
           {SKILL_CATEGORIES.map(({ title, skills, Icon }) => (
             <article key={title} className={styles.card}>
               <div className={styles.header}>
-                <Icon size={17} className={styles.icon} aria-hidden="true" />
+                <Icon size={18} className={styles.icon} aria-hidden="true" />
                 <h3 className={styles.title}>{title}</h3>
               </div>
 
-              <div
-                className={styles.list}
-                role="list"
-                aria-label={`${title} skills`}
-              >
-                {skills.map((skill) => (
-                  <TechTag key={`${title}-${skill}`} label={skill} />
-                ))}
-              </div>
+              <ul className={styles.list} aria-label={`${title} skills`}>
+                {skills.map((skill) => {
+                  const label = typeof skill === 'string' ? skill : skill.label;
+                  const isPrimary =
+                    typeof skill === 'object' && skill !== null && 'primary' in skill
+                      ? Boolean(skill.primary)
+                      : PRIMARY_SKILLS.has(label);
+
+                  return (
+                    <li key={`${title}-${label}`} className={styles.item}>
+                      <TechTag label={label} primary={isPrimary} />
+                    </li>
+                  );
+                })}
+              </ul>
             </article>
           ))}
         </div>

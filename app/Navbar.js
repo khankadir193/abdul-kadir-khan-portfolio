@@ -144,7 +144,7 @@ export default function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Download size={14} aria-hidden="true" />
+                <Download size={16} aria-hidden="true" />
                 <span>Resume</span>
               </a>
             </div>
@@ -198,7 +198,7 @@ export default function Navbar() {
                   rel="noopener noreferrer"
                   onClick={closeMenu}
                 >
-                  <Download size={15} aria-hidden="true" />
+                  <Download size={16} aria-hidden="true" />
                   <span>Download Resume</span>
                 </a>
               </li>

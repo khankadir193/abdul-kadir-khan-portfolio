@@ -6,8 +6,8 @@ import styles from './About.module.css';
 
 const STATS = [
   { value: '4+ years', label: 'Frontend engineering' },
-  { value: '10M+ downloads', label: 'StreamKar live-streaming platform' },
-  { value: 'Top 30%', label: 'of 2,989 in OpenAI × NamasteDev Codex Hackathon 2026' },
+  { value: '10M+ downloads', label: 'StreamKar platform' },
+  { value: 'Top 30%', label: 'of 2,989 participants' },
   { value: '2 full-stack apps', label: 'InsightAI & AI Help Desk' },
 ];
 
@@ -28,11 +28,11 @@ export default function About() {
               </h1>
 
               <p className={styles.role}>
-                Frontend Engineer · React.js,JavaScript, Next.js &amp; TypeScript
+                Frontend Engineer · React.js, JavaScript, Next.js &amp; TypeScript
               </p>
 
               <p className={styles.statement}>
-                Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.
+                Frontend Engineer with 4+ years building React.js fintech, streaming, and SaaS apps, plus full-stack Node.js, PostgreSQL, and Groq AI projects.
               </p>
 
               <div className={styles.ctaRow}>
@@ -88,7 +88,7 @@ export default function About() {
                   src="/kadir.jpeg"
                   alt="Abdul Kadir Khan"
                   fill
-                  sizes="(max-width: 768px) 144px, 192px"
+                  sizes="(max-width: 768px) 180px, 240px"
                   priority
                   className={styles.portraitImage}
                 />

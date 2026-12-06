@@ -27,7 +27,7 @@ export default function ExperienceSection() {
                 <div className={styles.header}>
                   <div className={styles.roleWrap}>
                     <div className={styles.titleRow}>
-                      <Briefcase size={16} className={styles.roleIcon} aria-hidden="true" />
+                      <Briefcase size={18} className={styles.roleIcon} aria-hidden="true" />
                       <h3 className={styles.title}>{exp.title}</h3>
                     </div>
                     <p className={styles.company}>{exp.company}</p>
