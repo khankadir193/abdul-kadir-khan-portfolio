@@ -1,8 +1,8 @@
-import Image from 'next/image';
 import { ArrowUpRight, FolderGit2 } from 'lucide-react';
 import { SectionTitle, TechTag } from '../SectionComponents';
 import { GitHubIcon } from '../components/Icons';
 import MotionSection from '../components/MotionSection';
+import ProjectPreview from '../components/ProjectPreview';
 import { projectsData } from '../data/projectsData';
 import styles from './ProjectsSection.module.css';
 
@@ -11,42 +11,6 @@ const COMPACT_TITLES = new Set([
   'Fitness App',
   'Quiz Application',
 ]);
-
-function getProjectInitials(title) {
-  const shortName = title.split(',')[0].trim();
-  const words = shortName.split(/\s+/).filter(Boolean);
-  if (words.length >= 2) {
-    return `${words[0][0]}${words[1][0]}`.toUpperCase();
-  }
-  const capitals = shortName.match(/[A-Z]/g);
-  if (capitals && capitals.length >= 2) {
-    return capitals.slice(0, 2).join('');
-  }
-  return shortName.slice(0, 2).toUpperCase();
-}
-
-function ProjectThumbnail({ project, priority = false }) {
-  return (
-    <div className={styles.thumbFrame}>
-      {project.image ? (
-        <Image
-          src={project.image}
-          alt={`${project.title} screenshot`}
-          fill
-          sizes="(max-width: 900px) 100vw, 480px"
-          priority={priority}
-          className={styles.thumbImage}
-        />
-      ) : (
-        <div className={styles.thumbFallback} aria-hidden="true">
-          <span className={styles.thumbInitials}>
-            {getProjectInitials(project.title)}
-          </span>
-        </div>
-      )}
-    </div>
-  );
-}
 
 function ProjectLinks({ project, compact = false }) {
   if (!project.github && (!project.link || project.link === '#')) {
@@ -105,7 +69,7 @@ export default function ProjectsSection() {
           {/* Featured & Primary Projects — identical two-column cards */}
           {featuredProjects.map((proj, index) => (
             <article key={proj.title} className={styles.featuredCard}>
-              <ProjectThumbnail project={proj} priority={index === 0} />
+              <ProjectPreview project={proj} priority={index === 0} />
 
               <div className={styles.featuredContent}>
                 <div className={styles.cardTop}>

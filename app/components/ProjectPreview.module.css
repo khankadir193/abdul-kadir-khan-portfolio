@@ -1,0 +1,232 @@
+.previewLink,
+.previewStatic {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+.previewLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.frame {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.previewLink:hover .frame,
+.previewLink:focus-visible .frame {
+  border-color: var(--accent);
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--border-hover);
+}
+
+.urlPill {
+  flex: 1;
+  min-width: 0;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mediaWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.screenshot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.18s ease;
+}
+
+.fallback {
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background:
+    radial-gradient(circle at 80% 15%, var(--accent-soft), transparent 60%),
+    var(--bg);
+  transition: transform 0.18s ease;
+}
+
+.previewLink:hover .screenshot,
+.previewLink:hover .fallback {
+  transform: scale(1.02);
+}
+
+.statRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.statTile {
+  padding: 7px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.statLabel {
+  display: block;
+  height: 5px;
+  width: 55%;
+  border-radius: 999px;
+  background: var(--border-hover);
+}
+
+.statValue {
+  display: block;
+  height: 8px;
+  width: 78%;
+  border-radius: 999px;
+  background: var(--accent);
+  opacity: 0.35;
+}
+
+.chartRow {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 6px;
+}
+
+.barChart,
+.lineChart {
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 8px;
+}
+
+.barChart {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.bar {
+  flex: 1;
+  min-height: 18%;
+  border-radius: 3px 3px 0 0;
+  background: var(--accent);
+  opacity: 0.32;
+}
+
+.bar:nth-child(4),
+.bar:nth-child(6) {
+  opacity: 0.48;
+}
+
+.lineChart {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.gridLine {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: var(--border);
+}
+
+.trendTrack {
+  position: absolute;
+  inset: 10px 8px;
+}
+
+.trendSegmentA,
+.trendSegmentB,
+.trendSegmentC {
+  position: absolute;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--accent);
+  opacity: 0.45;
+  transform-origin: left center;
+}
+
+.trendSegmentA {
+  left: 0;
+  bottom: 22%;
+  width: 38%;
+  transform: rotate(-18deg);
+}
+
+.trendSegmentB {
+  left: 34%;
+  bottom: 42%;
+  width: 34%;
+  transform: rotate(12deg);
+}
+
+.trendSegmentC {
+  left: 65%;
+  bottom: 32%;
+  width: 36%;
+  transform: rotate(-24deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .frame,
+  .screenshot,
+  .fallback {
+    transition: none;
+  }
+
+  .previewLink:hover .screenshot,
+  .previewLink:hover .fallback {
+    transform: none;
+  }
+}
