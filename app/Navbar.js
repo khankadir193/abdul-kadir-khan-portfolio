@@ -17,7 +17,8 @@ const NAV_ITEMS = [
 export default function Navbar() {
   const [activeSection, setActiveSection] = useState('about');
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { theme, toggleTheme } = useTheme();
+  const { theme, mounted, toggleTheme } = useTheme();
+  const themeLabel = `Switch to ${(mounted ? theme : 'dark') === 'dark' ? 'light' : 'dark'} theme`;
   const intersectingSections = useRef(new Map());
 
   const closeMenu = useCallback(() => {
@@ -130,7 +131,7 @@ export default function Navbar() {
                 type="button"
                 className={styles.themeBtn}
                 onClick={toggleTheme}
-                aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+                aria-label={themeLabel}
               >
                 <Sun size={16} className={styles.sunIcon} aria-hidden="true" />
                 <Moon size={16} className={styles.moonIcon} aria-hidden="true" />
@@ -154,7 +155,7 @@ export default function Navbar() {
               type="button"
               className={styles.themeBtn}
               onClick={toggleTheme}
-              aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+              aria-label={themeLabel}
             >
               <Sun size={16} className={styles.sunIcon} aria-hidden="true" />
               <Moon size={16} className={styles.moonIcon} aria-hidden="true" />
