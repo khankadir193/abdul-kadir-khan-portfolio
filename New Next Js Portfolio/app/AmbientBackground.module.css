@@ -1,0 +1,371 @@
+.ambientBackground {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+  contain: layout style paint;
+  background: radial-gradient(ellipse at top, rgba(0, 212, 255, 0.12) 0%, transparent 50%),
+              radial-gradient(ellipse at bottom, rgba(0, 153, 255, 0.08) 0%, transparent 50%);
+}
+
+.particleContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  animation: float 25s ease-in-out infinite;
+  box-shadow: 0 0 10px currentColor;
+  /* transition: all removed — triggered repaints on every animation frame */
+}
+
+/* Particle sizes */
+.particle.small {
+  width: 3px;
+  height: 3px;
+}
+
+.particle.medium {
+  width: 8px;
+  height: 8px;
+}
+
+.particle.large {
+  width: 12px;
+  height: 12px;
+}
+
+.particle.xlarge {
+  width: 16px;
+  height: 16px;
+}
+
+/* Particle shapes */
+.particle.square {
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+
+.particle.triangle {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 8px solid currentColor;
+  background: none;
+  box-shadow: none;
+}
+
+.particle.star {
+  background: none;
+  box-shadow: none;
+  position: relative;
+}
+
+.particle.star::before,
+.particle.star::after {
+  content: '';
+  position: absolute;
+  background: currentColor;
+  border-radius: 1px;
+}
+
+.particle.star::before {
+  width: 100%;
+  height: 20%;
+  top: 40%;
+  left: 0;
+}
+
+.particle.star::after {
+  width: 20%;
+  height: 100%;
+  top: 0;
+  left: 40%;
+}
+
+/* Animation directions */
+.particle.up {
+  animation: floatUp 30s ease-in-out infinite;
+}
+
+.particle.down {
+  animation: floatDown 35s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(100vh) translateX(0) rotate(0deg) scale(1);
+    opacity: 0;
+  }
+  10%, 90% {
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(50vh) translateX(20px) rotate(180deg) scale(1.1);
+    opacity: 1;
+  }
+}
+
+@keyframes floatUp {
+  0%, 100% {
+    transform: translateY(100vh) translateX(0) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+  10%, 90% {
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(20vh) translateX(-30px) rotate(360deg) scale(1.2);
+    opacity: 0.9;
+  }
+}
+
+@keyframes floatDown {
+  0%, 100% {
+    transform: translateY(-10vh) translateX(0) rotate(0deg) scale(1);
+    opacity: 0;
+  }
+  10%, 90% {
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateY(80vh) translateX(40px) rotate(-180deg) scale(0.9);
+    opacity: 1;
+  }
+}
+
+/* Sparkle effects */
+.sparkleContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sparkle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #fff;
+  border-radius: 50%;
+  animation: sparkle 3s ease-in-out infinite;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
+}
+
+.sparkle.large {
+  width: 4px;
+  height: 4px;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* Geometric shapes */
+.shapeContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.shape {
+  position: absolute;
+  opacity: 0.1;
+  animation: shapeFloat 40s linear infinite;
+  border: 1px solid rgba(0, 212, 255, 0.4);
+}
+
+.shape.hexagon {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 212, 255, 0.1));
+  clip-path: polygon(50% 0%, 93.3% 25%, 93.3% 75%, 50% 100%, 6.7% 75%, 6.7% 25%);
+}
+
+.shape.diamond {
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 153, 255, 0.1));
+  transform: rotate(45deg);
+}
+
+@keyframes shapeFloat {
+  0% {
+    transform: translateY(100vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.1;
+  }
+  90% {
+    opacity: 0.1;
+  }
+  100% {
+    transform: translateY(-10vh) translateX(50px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Enhanced wave container */
+.waveContainer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200%;
+  height: 250px;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,60 C300,100 600,20 900,60 C1050,80 1200,40 1200,60 L1200,120 L0,120 Z" fill="rgba(56, 189, 248, 0.08)"/></svg>');
+  background-size: 50% 100%;
+  animation: waveMove 15s ease-in-out infinite;
+  will-change: transform;
+}
+
+.wave:nth-child(2) {
+  animation-delay: -3s;
+  opacity: 0.6;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,80 C200,40 400,100 600,60 C800,20 1000,80 1200,60 L1200,120 L0,120 Z" fill="rgba(139, 92, 246, 0.06)"/></svg>');
+}
+
+.wave:nth-child(3) {
+  animation-delay: -6s;
+  opacity: 0.4;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,40 C250,80 500,20 750,60 C900,80 1050,30 1200,50 L1200,120 L0,120 Z" fill="rgba(236, 72, 153, 0.05)"/></svg>');
+}
+
+.wave:nth-child(4) {
+  animation-delay: -9s;
+  opacity: 0.3;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,70 C300,30 600,90 900,50 C1050,70 1200,30 1200,60 L1200,120 L0,120 Z" fill="rgba(34, 197, 94, 0.04)"/></svg>');
+}
+
+@keyframes waveMove {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-25%);
+  }
+}
+
+/* Gradient orbs */
+.orbContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  animation: orbDrift 50s ease-in-out infinite;
+  filter: blur(20px);
+  /* will-change removed — transform+opacity are compositor-friendly without hints;
+     explicit will-change on blurred elements forces 4 permanent GPU texture layers */
+}
+
+.orb:nth-child(1) {
+  top: 15%;
+  left: 20%;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.15) 0%, transparent 70%);
+  animation-delay: 0s;
+}
+
+.orb:nth-child(2) {
+  top: 70%;
+  right: 25%;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.12) 0%, transparent 70%);
+  animation-delay: -10s;
+}
+
+.orb:nth-child(3) {
+  top: 40%;
+  left: 70%;
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.1) 0%, transparent 70%);
+  animation-delay: -20s;
+}
+
+.orb:nth-child(4) {
+  bottom: 20%;
+  left: 10%;
+  width: 90px;
+  height: 90px;
+  background: radial-gradient(circle, rgba(34, 197, 94, 0.08) 0%, transparent 70%);
+  animation-delay: -30s;
+}
+
+@keyframes orbDrift {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translate(50px, -30px) scale(1.1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translate(-30px, 40px) scale(0.9);
+    opacity: 0.4;
+  }
+  75% {
+    transform: translate(40px, 20px) scale(1.05);
+    opacity: 0.6;
+  }
+}
+
+/* Remove old pseudo-elements */
+.ambientBackground::before,
+.ambientBackground::after {
+  display: none;
+}
+
+/* ─── Accessibility: Reduced Motion ────────────────────────────────────────
+   When the OS/browser preference is set to "reduce motion", pause all
+   decorative animations. Visual layout and color are preserved; only motion
+   is suppressed. Content-critical functionality is unaffected.
+   ─────────────────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .particle,
+  .sparkle,
+  .shape,
+  .wave,
+  .orb {
+    animation-play-state: paused;
+  }
+}

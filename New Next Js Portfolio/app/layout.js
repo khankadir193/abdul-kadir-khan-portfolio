@@ -1,0 +1,85 @@
+import { Geist, Geist_Mono } from 'next/font/google';
+import './globals.css';
+import ClientProviders from './ClientProviders';
+
+const geistSans = Geist({
+  variable: '--font-geist-sans',
+  subsets: ['latin'],
+  display: 'swap',
+  preload: true,
+});
+
+const geistMono = Geist_Mono({
+  variable: '--font-geist-mono',
+  subsets: ['latin'],
+  display: 'swap',
+  preload: false,
+});
+
+const SITE_URL = 'https://abdulkadir-khan.vercel.app';
+
+export const metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: 'Abdul Kadir Khan — Frontend Developer',
+  description:
+    'Portfolio of Abdul Kadir Khan, a Frontend Developer with 4+ years of experience building scalable React, Next.js, and full-stack web applications.',
+  icons: {
+    icon: '/favicon.ico',
+    shortcut: '/favicon.ico',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: SITE_URL,
+    title: 'Abdul Kadir Khan — Frontend Developer',
+    description:
+      'Frontend Developer with 4+ years of experience building scalable, high-performance web applications with React, Next.js, and TypeScript.',
+    siteName: 'Abdul Kadir Khan Portfolio',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Abdul Kadir Khan — Frontend Developer',
+    description:
+      'Frontend Developer with 4+ years of experience building scalable web applications.',
+  },
+};
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
+};
+
+const themeInitScript = `(function(){try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;}else{document.documentElement.dataset.theme='dark';}}catch(e){document.documentElement.dataset.theme='dark';}})();`;
+
+export default function RootLayout({ children }) {
+  return (
+    <html
+      lang="en"
+      data-theme="dark"
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable}`}
+    >
+      <head>
+        <meta name="theme-color" content="#09090b" />
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
+      <body>
+        <ClientProviders>
+          <main>{children}</main>
+        </ClientProviders>
+      </body>
+    </html>
+  );
+}
