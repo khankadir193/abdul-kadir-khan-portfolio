@@ -20,9 +20,9 @@ const SITE_URL = 'https://abdulkadir-khan.vercel.app';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Abdul Kadir Khan — Frontend Developer',
+  title: 'Abdul Kadir Khan — Frontend Engineer',
   description:
-    'Portfolio of Abdul Kadir Khan, a Frontend Developer with 4+ years of experience building scalable React, Next.js, and full-stack web applications.',
+    'Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.',
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
@@ -42,16 +42,16 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: SITE_URL,
-    title: 'Abdul Kadir Khan — Frontend Developer',
+    title: 'Abdul Kadir Khan — Frontend Engineer',
     description:
-      'Frontend Developer with 4+ years of experience building scalable, high-performance web applications with React, Next.js, and TypeScript.',
+      'Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.',
     siteName: 'Abdul Kadir Khan Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Abdul Kadir Khan — Frontend Developer',
+    title: 'Abdul Kadir Khan — Frontend Engineer',
     description:
-      'Frontend Developer with 4+ years of experience building scalable web applications.',
+      'Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.',
   },
 };
 

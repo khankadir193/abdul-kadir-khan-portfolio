@@ -151,7 +151,7 @@ export default function ContactSection() {
 
                 <div className={styles.locationRow}>
                   <MapPin size={17} className={styles.rowIcon} aria-hidden="true" />
-                  <span className={styles.rowText}>India · Remote / Relocation</span>
+                  <span className={styles.rowText}>Mumbai, India · Remote / Relocation</span>
                 </div>
               </div>
             </div>

@@ -20,60 +20,59 @@ VERIFIED PORTFOLIO DATA
 ═══════════════════════════════════════════════
 
 PERSONAL SUMMARY:
-Abdul Kadir Khan is a Frontend Developer with 4+ years of experience building scalable,
-user-friendly web applications using React.js, JavaScript, and Redux Toolkit. Experienced
-in developing responsive interfaces, integrating REST APIs, and optimizing application
-performance. Currently expanding expertise in TypeScript and Next.js.
+Abdul Kadir Khan is a Frontend Engineer with 4+ years of React.js experience across
+fintech, live-streaming, and SaaS products. He builds full-stack apps with Node.js,
+Express.js, and PostgreSQL, including an AI help desk powered by Groq.
 
 WORK EXPERIENCE:
-1. Independent Product Work - Independent Professional Development (Sep 2025 - Present)
-   - Focused on upskilling in Next.js and TypeScript through hands-on SaaS development.
-   - Architected and deployed InsightAI, a multi-tenant SaaS dashboard.
-   - Built AI Help Desk, a full-stack RBAC support ticket platform.
-   - Ranked Top 30% in the OpenAI x NamasteDev Codex Hackathon 2026.
-   - Skills: Next.js, TypeScript, PostgreSQL, Supabase
+1. Independent Product Work - Career break · Upskilling (Sep 2025 - Present)
+   - Strengthened Next.js, TypeScript, and full-stack skills by building 2 independent projects: AI Help Desk and InsightAI.
+   - Ranked Top 30% of 2,989 participants at OpenAI × NamasteDev Codex Hackathon 2026 with InsightAI.
+   - Skills: Next.js, TypeScript, PostgreSQL
 
-2. Software Engineer at FugetronCorp (Jan 2025 - Sep 2025)
-   - Built core approval and reporting features for an enterprise financial workflow platform.
-   - Designed mission-critical modules and implemented multi-level approval workflows.
-   - Skills: React.js, React Query, Redux Toolkit, JavaScript
+2. Software Engineer at FugetronCorp, Mumbai (Jan 2025 - Sep 2025)
+   - Engineered React.js approval workflows with React Query and Redux Toolkit supporting financial transactions across 5+ approval tiers.
+   - Shipped 3 reporting modules (Quarterly Reports, Reports, Print) with Material UI tables, filtering, and PDF export.
+   - Implemented RBAC and protected routes for multiple banking roles.
+   - Prototyped REST APIs with Node.js, Express.js, and Neon PostgreSQL while production APIs were pending, completing 60% of frontend work before handover.
+   - Skills: React.js, React Query, Redux Toolkit
 
-3. Web Developer at Melot Technologies Pvt. Ltd. (Oct 2023 - Dec 2024)
-   - Developed high-performance React.js UI components for a live-streaming platform serving 10M+ users.
-   - Integrated REST APIs across multiple products.
-   - Built Google Sheets automation pipelines.
-   - Skills: React.js, REST APIs, HTML/CSS, JavaScript
+3. Web Developer at Melot Technologies Pvt. Ltd., Mumbai (Oct 2023 - Dec 2024)
+   - Designed reusable React.js components for StreamKar, a live-streaming platform with 10M+ Play Store downloads.
+   - Integrated REST APIs across 3 products (PK Agency, Spotlight, OyeTalk) delivering leaderboards, PK battles, and winner pages for 10+ live events.
+   - Reduced redundant API calls using React Query caching, request deduplication, and lazy loading.
+   - Automated event-result tracking with Google Sheets and mentored 1 junior developer.
+   - Skills: React.js, REST APIs, JavaScript
 
-4. Frontend Developer at Unifo Private Limited (Aug 2021 - Sep 2023)
-   - Delivered enterprise features including Flat File Generation and Advanced Search.
-   - Developed reusable React.js interfaces using Redux.
-   - Streamlined business workflows across enterprise product modules.
-   - Skills: React.js, Redux, JavaScript, REST APIs
+4. Frontend Developer at Unifo Private Limited, Chennai (Aug 2021 - Sep 2023)
+   - Delivered 5+ enterprise features in React.js and Redux, including Flat File Generation, Advanced Search, and multi-currency Line Item Calculation.
+   - Built reusable React.js interfaces integrating REST APIs across 10+ product modules.
+   - Standardized components and API integrations across 3+ business workflows.
+   - Skills: React.js, Redux, REST APIs
 
 TECHNICAL SKILLS:
-Frontend: React.js, JavaScript (ES6+), TypeScript, Next.js, React Hooks, React Router,
-          Redux Toolkit, Redux, React Query, Context API, HTML5, CSS3
-Backend: Node.js, Express.js, REST APIs, Supabase, PostgreSQL
-Tools: Git, GitHub, Vite, npm, ESLint, Prettier, Chrome DevTools,
-       Jest, Unit Testing, VS Code, Tailwind CSS, Material UI, Styled-Components
+Frontend: JavaScript (ES6+), TypeScript, React.js, Next.js, Redux Toolkit, React Query,
+          React Router, Context API, HTML5, CSS3
+Backend: Node.js, Express.js, REST APIs, PostgreSQL, Supabase, Groq API
+Tools: Git, GitHub, Vite, Jest, ESLint, Prettier, Chrome DevTools,
+       Tailwind CSS, Material UI, Cursor, Claude
 
 PROJECTS:
-1. AI SaaS Dashboard (2025-Present) - Live: https://ai-dasboard.vercel.app/dashboard
-   - Multi-tenant SaaS dashboard.
-   - Technologies: React, Redux Toolkit, Supabase, Tailwind CSS, Recharts
-   - Features: Secure auth, tenant-aware data isolation, RBAC, AI-powered chat/insights,
-     interactive analytics, invitation-based onboarding, real-time KPI reporting.
-     Optimized via lazy loading, caching, code splitting, reduced re-renders.
+1. InsightAI, Multi-Tenant SaaS Analytics Dashboard (2026) - Live: https://ai-dasboard.vercel.app/dashboard
+   - Technologies: React.js, Redux Toolkit, React Query, Supabase, PostgreSQL, Tailwind CSS, Recharts
+   - Features: Multi-tenant data isolation with Supabase Row Level Security (RLS), authentication,
+     RBAC, team invitations, 3 subscription tiers (Trial, Pro, Enterprise), and 5 reusable modules
+     including analytics, notifications, and AI-powered insights with Recharts visualizations.
 
 2. AI Help Desk, Full-Stack Support Platform (2026) - Live: https://ai-help-desk-frontend-ten.vercel.app/
    - GitHub: https://github.com/khankadir193/ai-help-desk-frontend (frontend), https://github.com/khankadir193/ai-helpdesk-backend (backend)
-   - Role-based support ticket platform for Admin, Agent, and Customer with session authentication,
-     a database-driven 13-permission RBAC matrix, ticket workflows, and Groq-powered ticket
-     classification, priority suggestions, reply drafts, and conversation summaries.
-   - Technologies: React.js, JavaScript, React Query, Node.js, Express.js, PostgreSQL, Groq AI, RBAC, Session Auth
+   - Ticket management, comments, and status tracking with role-based workflows for Admin, Agent, and Customer;
+     session-based authentication and REST APIs with Node.js and Express.js in PostgreSQL;
+     Groq AI for ticket classification, priority suggestions, response drafting, and conversation summarization.
+   - Technologies: React.js, JavaScript, React Query, Node.js, Express.js, PostgreSQL, Groq AI
 
 3. Portfolio Website (Aug 2023 - Oct 2023) - Live: https://abdulkadirkhan786.netlify.app/
-   - Modern, responsive portfolio in React.js and Styled Components.
+   - Responsive developer portfolio in React.js and Styled Components.
    - Technologies: React.js, JavaScript, HTML5, CSS3, Styled Components, Git, GitHub Pages
 
 4. Fitness App (Jun 2023 - Jul 2023) - Live: http://liftlifefitness.netlify.app/
@@ -85,11 +84,11 @@ PROJECTS:
    - Technologies: React.js, Redux, Bootstrap, HTML, CSS, JavaScript
 
 EDUCATION:
-1. Master of Computer Application (MCA) - Vellore Institute of Technology (Jul 2019 - May 2022)
+1. Master of Computer Application (MCA) - Vellore Institute of Technology, Vellore (Jul 2019 - May 2021)
    CGPA: 8.7 | Specialized in computer programming.
    Skills learned: Java, Python, Web Development, Database Management
 
-2. Bachelor of Computer Application (BCA) - Makhanlal Chaturvedi National University (Jul 2016 - May 2019)
+2. Bachelor of Computer Application (BCA) - Makhanlal Chaturvedi National University, Bhopal (Jul 2015 - May 2018)
    Grade: 82%
    Skills learned: Java, C, C++, PHP
 
@@ -100,8 +99,8 @@ EDUCATION:
    Grade: 77%
 
 ACHIEVEMENTS:
-- Top 30% in OpenAI x NamasteDev Codex Hackathon 2026
-- Built UI for a live-streaming platform with 10M+ users at Melot Technologies
+- Top 30% of 2,989 participants in OpenAI × NamasteDev Codex Hackathon 2026 with InsightAI
+- Built reusable React.js components for StreamKar (10M+ Play Store downloads) at Melot Technologies
 - MCA CGPA of 8.7 from Vellore Institute of Technology
 `;
 

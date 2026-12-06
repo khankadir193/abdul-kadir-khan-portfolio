@@ -1,23 +1,23 @@
 // Projects data
 export const projectsData = [
   {
-    title: 'AI SaaS Dashboard',
+    title: 'InsightAI, Multi-Tenant SaaS Analytics Dashboard',
     featured: true,
     description:
-      'Multi-tenant SaaS analytics dashboard featuring tenant-aware data isolation, role-based access control, AI-powered chat insights, invitation onboarding, and real-time KPI reporting optimized via code splitting and caching.',
+      'Multi-tenant SaaS analytics dashboard with Supabase Row Level Security (RLS), authentication, RBAC, team invitations, 3 subscription tiers, and Recharts visualizations.',
     highlights: [
-      'Architected tenant-isolated data views and RBAC-protected routes with Supabase.',
-      'Delivered interactive Recharts KPI dashboards and AI-assisted insights.',
-      'Improved runtime efficiency through lazy loading, caching, and reduced re-renders.',
+      'Multi-tenant data isolation with Supabase Row Level Security (RLS), protecting each company’s data.',
+      'Authentication, RBAC, team invitations, and 3 subscription tiers: Trial, Pro, and Enterprise.',
+      '5 reusable modules, including analytics, notifications, and AI-powered insights, with Recharts visualizations.',
     ],
-    technologies: ['React', 'Redux Toolkit', 'Supabase', 'Tailwind CSS'],
+    technologies: ['React.js', 'Redux Toolkit', 'React Query', 'Supabase'],
     link: 'https://ai-dasboard.vercel.app/dashboard',
-    period: '2025–Present',
+    period: '2026',
   },
   {
     title: 'AI Help Desk, Full-Stack Support Platform',
     description:
-      'Role-based support ticket platform for Admin, Agent, and Customer with session auth, a 13-permission RBAC matrix, and Groq-powered ticket classification, priority suggestions, reply drafts, and conversation summaries.',
+      'Ticket management, comments, and status tracking with role-based workflows for Admin, Agent, and Customer; session-based authentication and REST APIs with Node.js and Express.js in PostgreSQL; Groq AI for ticket classification, priority suggestions, response drafting, and conversation summarization.',
     technologies: ['React.js', 'Node.js', 'PostgreSQL', 'Groq AI'],
     link: 'https://ai-help-desk-frontend-ten.vercel.app/',
     github: 'https://github.com/khankadir193/ai-help-desk-frontend',
@@ -26,7 +26,7 @@ export const projectsData = [
   {
     title: 'Portfolio Website',
     description:
-      'Responsive developer portfolio built with React.js and Styled Components using modular component architecture and clean navigation to showcase projects and experience.',
+      'Responsive developer portfolio in React.js and Styled Components with modular architecture and clean navigation.',
     technologies: ['React.js', 'JavaScript', 'Styled Components', 'CSS3'],
     link: 'https://abdulkadirkhan786.netlify.app/',
     period: 'Aug 2023 – Oct 2023',
@@ -34,7 +34,7 @@ export const projectsData = [
   {
     title: 'Fitness App',
     description:
-      'Exercise discovery and workout guidance web app featuring categorized routines, target muscle filtering, and third-party exercise API integration.',
+      'Workout guidance app with categorized exercises, target muscle filtering, and third-party exercise API integration.',
     technologies: ['React.js', 'Redux', 'Material UI', 'RapidAPI'],
     link: 'http://liftlifefitness.netlify.app/',
     period: 'Jun 2023 – Jul 2023',
@@ -42,7 +42,7 @@ export const projectsData = [
   {
     title: 'Quiz Application',
     description:
-      'Interactive React.js assessment tool covering fundamental and advanced concepts with instant scoring and state management via Redux.',
+      'Interactive React.js quiz covering basic and advanced concepts with instant scoring and Redux state management.',
     technologies: ['React.js', 'Redux', 'JavaScript', 'Bootstrap'],
     link: 'https://reactbrainchallenges.netlify.app/',
     period: 'Jun 2023 – Jul 2023',

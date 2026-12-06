@@ -6,9 +6,9 @@ import styles from './About.module.css';
 
 const STATS = [
   { value: '4+ years', label: 'Frontend engineering' },
-  { value: '10M+ users', label: 'Live-streaming UI at Melot' },
-  { value: 'Top 30%', label: 'OpenAI × Codex Hackathon' },
-  { value: '5 projects', label: 'Production & full-stack apps' },
+  { value: '10M+ downloads', label: 'StreamKar live-streaming platform' },
+  { value: 'Top 30%', label: 'of 2,989 in OpenAI × NamasteDev Codex Hackathon 2026' },
+  { value: '2 full-stack apps', label: 'InsightAI & AI Help Desk' },
 ];
 
 export default function About() {
@@ -28,11 +28,11 @@ export default function About() {
               </h1>
 
               <p className={styles.role}>
-                Frontend Developer · React, Next.js &amp; TypeScript
+                Frontend Engineer · React.js,JavaScript, Next.js &amp; TypeScript
               </p>
 
               <p className={styles.statement}>
-                Building fast, accessible, scalable web applications and SaaS products with 4+ years of production experience.
+                Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.
               </p>
 
               <div className={styles.ctaRow}>

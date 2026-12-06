@@ -1,15 +1,15 @@
 // Education data (MCA & BCA only)
 export const educationData = [
   {
-    degree: 'Master of Computer Applications (MCA)',
-    institution: 'Vellore Institute of Technology',
-    period: 'Jul 2019 – May 2022',
-    cgpa: 'CGPA: 8.7 · Specialized in computer programming',
+    degree: 'Master of Computer Application (MCA)',
+    institution: 'Vellore Institute of Technology, Vellore',
+    period: 'Jul 2019 – May 2021',
+    cgpa: 'CGPA: 7.6 · Specialized in computer programming',
   },
   {
-    degree: 'Bachelor of Computer Applications (BCA)',
-    institution: 'Makhanlal Chaturvedi National University',
-    period: 'Jul 2016 – May 2019',
-    cgpa: 'Grade: 82% · Core computer science & programming',
+    degree: 'Bachelor of Computer Application (BCA)',
+    institution: 'Makhanlal Chaturvedi National University, Bhopal',
+    period: 'Jul 2015 – May 2018',
+    cgpa: 'Grade: 60% · Core computer science & programming',
   },
 ];
