@@ -69,7 +69,11 @@ export default function ProjectsSection() {
           {/* Featured & Primary Projects — identical two-column cards */}
           {featuredProjects.map((proj, index) => (
             <article key={proj.title} className={styles.featuredCard}>
-              <ProjectPreview project={proj} priority={index === 0} />
+              <ProjectPreview
+                project={proj}
+                priority={index === 0}
+                variant={proj.title.toLowerCase().includes('help desk') ? 'tickets' : 'dashboard'}
+              />
 
               <div className={styles.featuredContent}>
                 <div className={styles.cardTop}>

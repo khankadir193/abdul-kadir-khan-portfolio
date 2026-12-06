@@ -1,9 +1,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Image from 'next/image';
+import { Sparkles } from 'lucide-react';
 import styles from './ProjectPreview.module.css';
 
 const BAR_HEIGHTS = ['42%', '68%', '52%', '86%', '64%', '94%'];
+
+const TICKET_ROWS = [
+  { status: 'accent', priority: 'high', titleW: '78%', subW: '54%', selected: true },
+  { status: 'green', priority: 'med', titleW: '66%', subW: '46%', selected: false },
+  { status: 'amber', priority: 'high', titleW: '82%', subW: '58%', selected: false },
+  { status: 'accent', priority: 'low', titleW: '60%', subW: '42%', selected: false },
+];
 
 function getConventionImagePath(title) {
   const slug = title
@@ -56,7 +64,11 @@ function getPreviewAlt(project) {
   return `${shortName} application dashboard preview`;
 }
 
-export default function ProjectPreview({ project, priority = false }) {
+export default function ProjectPreview({
+  project,
+  priority = false,
+  variant = 'dashboard',
+}) {
   const imageSrc = resolveImageSource(project);
   const domain = getLiveDomain(project.link);
   const shortTitle = project.title.split(',')[0].trim();
@@ -85,6 +97,94 @@ export default function ProjectPreview({ project, priority = false }) {
             preload={priority}
             className={styles.screenshot}
           />
+        ) : variant === 'tickets' ? (
+          <div className={styles.ticketsFallback} aria-hidden="true">
+            <div className={styles.tkSidebar}>
+              <span className={`${styles.tkNavDot} ${styles.tkNavActive}`} />
+              <span className={styles.tkNavDot} />
+              <span className={styles.tkNavDot} />
+              <span className={styles.tkNavDot} />
+            </div>
+
+            <div className={styles.tkMain}>
+              <div className={styles.tkHeader}>
+                <div className={styles.tkHeaderLeft}>
+                  <span className={styles.tkTitleBar} />
+                  <div className={styles.tkFilters}>
+                    <span className={`${styles.tkFilter} ${styles.tkFilterActive}`} />
+                    <span className={styles.tkFilter} />
+                    <span className={styles.tkFilter} />
+                  </div>
+                </div>
+                <span className={styles.tkSearch} />
+              </div>
+
+              <div className={styles.tkBody}>
+                <div className={styles.tkList}>
+                  {TICKET_ROWS.map((row, idx) => (
+                    <div
+                      key={idx}
+                      className={`${styles.tkRow} ${
+                        row.selected ? styles.tkRowSelected : ''
+                      }`}
+                    >
+                      <span
+                        className={`${styles.tkStatusDot} ${
+                          row.status === 'green'
+                            ? styles.tkStatusGreen
+                            : row.status === 'amber'
+                            ? styles.tkStatusAmber
+                            : styles.tkStatusAccent
+                        }`}
+                      />
+                      <div className={styles.tkRowLines}>
+                        <span
+                          className={styles.tkRowTitle}
+                          style={{ width: row.titleW }}
+                        />
+                        <span
+                          className={styles.tkRowSub}
+                          style={{ width: row.subW }}
+                        />
+                      </div>
+                      <span
+                        className={`${styles.tkPriority} ${
+                          row.priority === 'high'
+                            ? styles.tkPriorityHigh
+                            : row.priority === 'med'
+                            ? styles.tkPriorityMed
+                            : styles.tkPriorityLow
+                        }`}
+                      />
+                      <span className={styles.tkAvatar} />
+                    </div>
+                  ))}
+                </div>
+
+                <div className={styles.tkDetail}>
+                  <div className={styles.tkThread}>
+                    <div className={styles.tkBubble}>
+                      <span className={styles.tkBubbleLine} style={{ width: '88%' }} />
+                      <span className={styles.tkBubbleLine} style={{ width: '64%' }} />
+                    </div>
+                    <div className={`${styles.tkBubble} ${styles.tkBubbleReply}`}>
+                      <span className={styles.tkBubbleLine} style={{ width: '82%' }} />
+                      <span className={styles.tkBubbleLine} style={{ width: '56%' }} />
+                    </div>
+                  </div>
+
+                  <div className={styles.tkAiBox}>
+                    <div className={styles.tkAiHeader}>
+                      <Sparkles size={10} className={styles.tkSparkle} />
+                      <span className={styles.tkAiLabel} />
+                    </div>
+                    <span className={styles.tkAiLine} />
+                    <span className={styles.tkSendPill} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         ) : (
           <div className={styles.fallback} aria-hidden="true">
             <div className={styles.statRow}>
