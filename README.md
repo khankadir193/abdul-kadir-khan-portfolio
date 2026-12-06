@@ -1,339 +1,180 @@
-# Abdul Kadir Khan - Professional Portfolio
+# Abdul Kadir Khan — Developer Portfolio
 
-![Portfolio Preview](https://img.shields.io/badge/Portfolio-Abdul%20Kadir%20Khan-blue?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-16.2.1-black?style=flat-square&logo=next.js)
-![React](https://img.shields.io/badge/React-19.2.4-blue?style=flat-square&logo=react)
-![Material--UI](https://img.shields.io/badge/Material--UI-7.3.9-blue?style=flat-square&logo=material-ui)
+Personal portfolio built with Next.js 16 (App Router), React 19, CSS Modules, an AI portfolio assistant, and a Resend-powered contact API.
 
-### ✨ Advanced Animations
-- **Ambient Background Motion**: Dynamic particle system with floating elements, geometric shapes, and wave animations
-- **Background Name Display**: "ABDUL KADIR KHAN" appears throughout the page with subtle ambient animations
-- **Interactive Card Animations**: Hover effects on skill, experience, and project cards
-- **Hero Section Animations**: Smooth entrance animations for main content
+[![Next.js](https://img.shields.io/badge/Next.js-16.5.0-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.2.4-149ECA?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
+[![Styling](https://img.shields.io/badge/Styling-CSS%20Modules-1572B6?style=flat-square&logo=css3&logoColor=white)](app/globals.css)
+[![Deploy with Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/new/clone?repository-url=https://github.com/khankadir193/abdul-kadir-khan-portfolio)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-### 🎨 Design & UI
-- **Dark Theme**: Modern dark color scheme with cyan/teal accent colors
-- **Responsive Design**: Fully responsive across all device sizes
-- **Material-UI Components**: Professional UI components with custom styling
-- **Glassmorphism Effects**: Backdrop blur and transparency effects
-- **Gradient Accents**: Beautiful gradient text and background effects
+[Live Demo](https://abdulkadir-khan.vercel.app) · [GitHub Repository](https://github.com/khankadir193/abdul-kadir-khan-portfolio) · [Resume (PDF)](public/cv/Kadir-CV.pdf)
 
-### 🚀 Performance
-- **Next.js 16**: Latest Next.js with App Router
-- **Optimized Fonts**: Geist font family for modern typography
-- **CSS Modules**: Scoped styling for component isolation
-- **Client-Side Hydration**: Optimized for performance
+<!-- TODO: confirm the live production URL in app/layout.js (SITE_URL) matches your active Vercel deployment -->
 
-## � Portfolio Structure & Architecture
+## Preview
 
-### 🏗️ Project Structure
-```
-Portfolio-Next-Js/
-├── app/                          # Next.js App Router directory
-│   ├── data/                   # Data management
-│   │   ├── skillsData.js         # Skills categorization and data
-│   │   ├── experiencesData.js     # Professional experience data
-│   │   ├── educationData.js       # Educational background data
-│   │   └── projectsData.js       # Project showcase data
-│   ├── sections/                 # Page sections/components
-│   │   ├── SkillsSection.js       # Skills display with smart scrolling
-│   │   ├── ExperienceSection.js   # Professional experience timeline
-│   │   ├── EducationSection.js     # Academic achievements
-│   │   ├── ContactSection.js      # Contact form and social links
-│   │   └── ProjectSection.js     # Project showcase grid
-│   ├── Hero.js                 # Landing hero section with animations
-│   ├── Footer.js               # Footer with social links
-│   ├── Navbar.js               # Fixed navigation with download options
-│   ├── globals.css             # Global styles and animations
-│   └── layout.js              # Root layout component
-├── public/                     # Static assets
-│   ├── cv/                    # Resume files
-│   │   └── Kadir-CV.pdf       # Downloadable resume
-│   └── images/                 # Static images
-├── docs/                      # Documentation
-└── package.json               # Dependencies and scripts
-```
+<!-- TODO: add desktop screenshot or GIF, e.g. ![Desktop Preview](public/preview-desktop.png) -->
+<!-- TODO: add mobile screenshot or GIF, e.g. ![Mobile Preview](public/preview-mobile.png) -->
 
-### 🧠 Design Logic & Architecture
+## About
 
-#### 🎯 Smart Content Management
-- **Dynamic Skills Display**: Intelligent scroll detection for content overflow
-- **Equal Height Cards**: Maintains visual consistency across categories
-- **Responsive Grid System**: Adaptive layout for all screen sizes
-- **Component Isolation**: CSS Modules for style encapsulation
+A production portfolio application for **Abdul Kadir Khan**, a Frontend Developer with 4+ years of experience shipping React, Next.js, and full-stack web applications. It gives recruiters and engineering teams a fast, structured overview of work history, shipped projects, technical skills, education, a downloadable resume, an interactive AI assistant, and a direct contact form.
 
-#### 🎨 Professional Design System
-- **Cyan Color Palette**: Consistent `#00d4ff` and `#0099ff` theme
-- **Glassmorphism Effects**: Backdrop blur with transparency layers
-- **Advanced Animations**: CSS keyframes with cubic-bezier easing
-- **Professional Typography**: Geist font with optimized letter spacing
+## Key Features
 
-#### 🔄 Interactive Navigation
-- **Fixed Navbar**: Always visible with smooth scroll behavior
-- **Smart Section Navigation**: Active state tracking with smooth scrolling
-- **Download Resume Options**: Multiple access points (navbar, hero, contact)
-- **Responsive Menu**: Adaptive design for mobile and desktop
+### UI, Theme & Motion
+- **Dark & Light Themes**: CSS custom properties under `[data-theme="dark"]` and `[data-theme="light"]` in [`app/globals.css`](app/globals.css), toggled via a navbar button with `localStorage` persistence (`portfolio-theme`).
+- **Zero-Flash & SSR-Safe Hydration**: An inline `<head>` script in [`app/layout.js`](app/layout.js) applies the saved or `prefers-color-scheme` theme before paint, paired with `useSyncExternalStore` in [`app/components/ThemeProvider.jsx`](app/components/ThemeProvider.jsx).
+- **Reduced-Motion Support**: Section entrance animations via Framer Motion (`MotionSection`) wrapped in `<MotionConfig reducedMotion="user">` alongside `@media (prefers-reduced-motion: reduce)` CSS rules.
 
-## 🛠️ Technologies & Implementation
+### Responsive Layout & Navigation
+- **Sticky Glassmorphic Navbar**: Tracks the active section with `IntersectionObserver`, supports smooth scrolling, and collapses into a mobile drawer with `Escape`-key dismissal and ref-counted body scroll locking ([`app/utils/scrollLock.js`](app/utils/scrollLock.js)).
+- **Resume Access**: Direct download links for [`public/cv/Kadir-CV.pdf`](public/cv/Kadir-CV.pdf) across the navbar (desktop and mobile), hero, and contact sections.
 
-### 🎯 Frontend Stack
-- **React 19.2.4**: Modern React with hooks and effects
-- **Next.js 16.2.1**: App Router, server components, optimization
-- **Material-UI 7.3.9**: Professional component library
-- **CSS Modules**: Scoped styling with custom animations
-- **TypeScript Ready**: Type safety and better development experience
+### AI Portfolio Assistant
+- **Grounded Q&A Dialog**: Accessible floating chat dialog (`role="dialog"`, focus trap, `Escape` handling, starter suggestion chips, and a 500-character input guard) in [`app/components/AIAssistant/AIAssistant.jsx`](app/components/AIAssistant/AIAssistant.jsx).
+- **Server-Side Groq API Route**: [`app/api/assistant/route.js`](app/api/assistant/route.js) calls `groq-sdk` (`openai/gpt-oss-120b`) with verified portfolio context and an in-memory per-IP rate limiter (20 requests per 10 minutes).
 
-### 🎨 Design Technologies
-- **CSS3 Animations**: Advanced keyframes and transitions
-- **Glassmorphism**: Backdrop-filter and transparency effects
-- **Responsive Design**: Mobile-first approach with breakpoints
-- **Custom Scrollbars**: Styled scrollbars for better UX
-- **Gradient System**: Dynamic gradient backgrounds and text effects
+### Contact Form
+- **Validated Email Delivery**: [`app/sections/ContactSection.js`](app/sections/ContactSection.js) and [`app/api/contact/route.js`](app/api/contact/route.js) validate name, email, and message on both client and server before sending via `resend`.
 
-### ⚡ Performance Optimizations
-- **Code Splitting**: Automatic with Next.js
-- **Image Optimization**: Next.js Image component with lazy loading
-- **Font Optimization**: Geist font with preload strategies
-- **SEO Optimization**: Meta tags, structured data, semantic HTML
-- **Bundle Optimization**: Tree shaking and minification
+### Performance, Security & SEO
+- **Server-First App Router Architecture**: Static sections render as React Server Components; interactive widgets are isolated in Client Components, with React Compiler (`reactCompiler: true`), `optimizeCss: true`, `next/font/google` (`Geist`, `Geist_Mono`), and `next/image` (WebP/AVIF).
+- **Security Headers**: Configured in [`next.config.mjs`](next.config.mjs) (`Content-Security-Policy`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Cross-Origin-Opener-Policy`, and `Cross-Origin-Embedder-Policy`).
+- **SEO & Accessibility**: Metadata API (Open Graph, Twitter cards, robots directives) in [`app/layout.js`](app/layout.js), semantic landmarks, `:focus-visible` outlines, and ARIA attributes across interactive controls.
 
-## � Key Features & Logic
+## Sections Overview
 
-### 📱 Smart Skills Section Logic
-```javascript
-// Intelligent overflow detection
-const isScrollable = ref.scrollHeight > ref.clientHeight;
-if (isScrollable) {
-  ref.classList.add(styles.scrollable);
-}
-```
-- **Dynamic Scrolling**: Only activates when content exceeds container
-- **Visual Indicators**: Gradient fade effect showing more content
-- **Equal Heights**: All cards maintain consistent 450px height
-- **Professional UX**: Custom cyan-themed scrollbars
+| Section | Component | Summary |
+| --- | --- | --- |
+| **Hero / About** | [`app/About.js`](app/About.js) | Availability badge, role headline, CTAs (View Projects, Download Resume), social links, portrait, and 4 career highlights. |
+| **Projects** | [`app/sections/ProjectsSection.js`](app/sections/ProjectsSection.js) | Featured project spotlight (`AI SaaS Dashboard`) with highlights plus 4 compact project cards with live and GitHub links. |
+| **Experience** | [`app/sections/ExperienceSection.js`](app/sections/ExperienceSection.js) | Chronological timeline across 4 roles (`Independent Product Work`, `FugetronCorp`, `Melot Technologies Pvt. Ltd.`, `Unifo Private Limited`). |
+| **Skills** | [`app/sections/SkillsSection.js`](app/sections/SkillsSection.js) | Three categorized skill cards covering Frontend, Backend, and Tools. |
+| **Education** | [`app/sections/EducationSection.js`](app/sections/EducationSection.js) | MCA (Vellore Institute of Technology) and BCA (Makhanlal Chaturvedi National University) credentials. |
+| **Contact** | [`app/sections/ContactSection.js`](app/sections/ContactSection.js) | Direct contact links (email, LinkedIn, GitHub), location summary, resume download, and Resend contact form. |
 
-### 🧭 Advanced Navigation System
-```javascript
-// Smart scroll behavior
-const handleNavClick = (e, item) => {
-  setActiveSection(item);
-  // Special handling for different sections
-  if (item === 'about') {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  } else if (item === 'contact') {
-    section.scrollIntoView({ behavior: 'smooth', block: 'end' });
-  }
-};
-```
-- **Section Detection**: Automatic active state tracking
-- **Smooth Scrolling**: Cubic-bezier easing animations
-- **URL Management**: Clean hash management
-- **Accessibility**: Proper ARIA labels and semantic HTML
+## Tech Stack
 
-#### 🔄 Navigation Flow Diagram
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                    NAVIGATION SYSTEM                           │
-├─────────────────────────────────────────────────────────────────┤
-│                                                         │
-│  [1b] Page Structure                                      │
-│  ┌─────────────────┬─────────────────┬─────────────────┐    │
-│  │   Navbar        │   Hero         │   Sections      │    │
-│  │ (Fixed)        │ (CTA Buttons)  │ (Lazy Loaded)  │    │
-│  └─────────────────┴─────────────────┴─────────────────┘    │
-│                                                         │
-│  [2b] Nav Click Handler                                   │
-│  ┌─────────────────────────────────────────────────────────────┐    │
-│  │ User Clicks Nav Item → setActiveSection(item)        │    │
-│  │ ├─ Special Cases:                                   │    │
-│  │ │  • about: scrollTo(0, smooth)               │    │
-│  │ │  • contact: scrollIntoView(smooth, block: end) │    │
-│  │ └─ Default: scrollIntoView(smooth)               │    │
-│  └─────────────────────────────────────────────────────────────┘    │
-│                                                         │
-│  [3b] Scroll Listener                                       │
-│  ┌─────────────────────────────────────────────────────────────┐    │
-│  │ useEffect(() => {                                 │    │
-│  │   const handleScroll = () => {                      │    │
-│  │     // Update active section based on scroll position    │    │
-│  │     const sections = ['skills', 'experience',         │    │
-│  │       'project', 'education', 'contact'];            │    │
-│  │     // Logic to determine current section             │    │
-│  │   };                                            │    │
-│  │   window.addEventListener('scroll', handleScroll);        │    │
-│  │   return () => window.removeEventListener('scroll',        │    │
-│  │     handleScroll);                                     │    │
-│  │ }, []);                                            │    │
-│  └─────────────────────────────────────────────────────────────┘    │
-│                                                         │
-│  Hero CTA Integration                                     │
-│  ┌─────────────────────────────────────────────────────────────┐    │
-│  │ View Projects Button → scrollTo('project')              │    │
-│  │ Download CV Button → open('/cv/Kadir-CV.pdf')       │    │
-│  └─────────────────────────────────────────────────────────────┘    │
-└─────────────────────────────────────────────────────────────────┘
+| Category | Technology |
+| --- | --- |
+| Framework | Next.js `16.5.0` (App Router, Turbopack) |
+| UI Library | React `19.2.4`, React DOM `19.2.4` |
+| Styling | CSS Modules, CSS Custom Properties, `critters` |
+| Animations | `framer-motion` `^15.0.1` |
+| Icons | `lucide-react` `^1.88.0`, custom SVG icons |
+| Fonts | `next/font/google` (`Geist`, `Geist_Mono`) |
+| AI Assistant | `groq-sdk` `^1.6.0` |
+| Email Delivery | `resend` `^6.26.0` |
+| Compiler & Linting | `babel-plugin-react-compiler` `^1.0.0`, `eslint` `^9`, `eslint-config-next` `16.5.0` |
+
+## Project Structure
+
+```text
+abdul-kadir-khan-portfolio/
+├── app/
+│   ├── api/                 # Server route handlers (/api/assistant, /api/contact)
+│   ├── components/          # Shared UI, ThemeProvider, MotionSection, and AIAssistant
+│   ├── data/                # Structured portfolio content (projects, experience, skills, education)
+│   ├── sections/            # Page section components and scoped CSS Modules
+│   ├── utils/               # Browser utilities (ref-counted scrollLock)
+│   ├── About.js             # Hero/About section
+│   ├── ClientProviders.jsx  # Client context wrappers (ThemeProvider, MotionConfig, AIAssistant)
+│   ├── Footer.js            # Site footer with navigation and social links
+│   ├── Navbar.js            # Sticky navigation bar, theme toggle, and mobile drawer
+│   ├── globals.css          # Theme tokens ([data-theme="dark" | "light"]) and global styles
+│   ├── layout.js            # Root layout, metadata, fonts, and pre-paint theme script
+│   └── page.js              # Home page composition
+├── docs/                    # Project documentation and optimization notes
+├── public/
+│   └── cv/                  # Downloadable resume PDF (Kadir-CV.pdf)
+├── eslint.config.mjs        # ESLint configuration
+├── jsconfig.json            # Path alias configuration (@/*)
+├── next.config.mjs          # Next.js config, image formats, compiler options, security headers
+├── package.json             # Dependencies and npm scripts
+└── LICENSE                  # MIT license
 ```
 
-#### ⚙️ Technical Implementation Details
+## Getting Started
 
-**Navbar Component (`app/Navbar.js`)**
-- **Fixed Positioning**: `position: fixed` with `z-index: 9999`
-- **Active State Management**: `useState` for tracking current section
-- **Click Handler**: `handleNavClick(e, item)` with special cases
-- **Smooth Scrolling**: `scrollIntoView({ behavior: 'smooth' })`
-- **URL Management**: `window.history.replaceState()` for clean hashes
+### Prerequisites
 
-**Hero Section (`app/Hero.js`)**
-- **CTA Buttons**: "View Projects" and "Download CV"
-- **Direct Navigation**: `scrollTo()` and `window.open()` methods
-- **3D Tilt Effect**: Mouse movement tracking with transform
-- **Responsive Design**: Mobile-optimized button layout
+- **Node.js**: `>= 20.9.0` (required by Next.js `16.5.0`)
+- **npm**: bundled with Node.js
 
-**Section Components (`app/sections/`)**
-- **Lazy Loading**: `dynamic()` imports with loading states
-- **Smooth Scrolling**: Integrated with navbar scroll behavior
-- **Active State**: Visual feedback for current section
-- **Performance**: Optimized rendering with React.memo
+### Installation & Local Development
 
-**Scroll Detection Logic**
-```javascript
-// Automatic section detection based on scroll position
-const getActiveSection = () => {
-  const scrollPosition = window.scrollY + window.innerHeight / 2;
-  // Check each section's position relative to viewport
-  sections.forEach(section => {
-    const element = document.getElementById(section);
-    if (element) {
-      const { offsetTop, offsetHeight } = element;
-      if (scrollPosition >= offsetTop && scrollPosition < offsetTop + offsetHeight) {
-        setActiveSection(section);
-        window.history.replaceState(null, null, `#${section}`);
-        return;
-      }
-    }
-  });
-};
-```
+1. **Clone the repository**
 
-**Performance Optimizations**
-- **Event Listeners**: Proper cleanup in useEffect return
-- **Debouncing**: Throttled scroll events for performance
-- **Memoization**: React.memo for component optimization
-- **Lazy Loading**: Code splitting with dynamic imports
-- **Smooth Animations**: CSS cubic-bezier easing functions
+   ```bash
+   git clone https://github.com/khankadir193/abdul-kadir-khan-portfolio.git
+   cd abdul-kadir-khan-portfolio
+   ```
 
-### 📥 Download Resume System
-- **Multiple Access Points**: Navbar, Hero, Contact sections
-- **File Management**: Proper PDF serving from `/cv/Kadir-CV.pdf`
-- **User Experience**: Download attribute for direct file download
-- **Professional Design**: Consistent button styling across sections
+2. **Install dependencies**
 
-## 🔍 SEO Optimization
+   ```bash
+   npm install
+   ```
 
-### 📊 Meta Tags & Structured Data
-- **Dynamic Meta Tags**: Page-specific titles and descriptions
-- **Open Graph**: Social media sharing optimization
-- **Twitter Cards**: Enhanced Twitter sharing
-- **Structured Data**: JSON-LD for search engines
-- **Semantic HTML**: Proper heading hierarchy and landmarks
+3. **Configure environment variables**
 
-### 🚀 Performance SEO
-- **Core Web Vitals**: Optimized for LCP, FID, CLS
-- **Mobile Optimization**: Touch-friendly interactions and responsive design
-- **Page Speed**: Optimized assets and lazy loading
-- **Accessibility**: WCAG compliance with proper ARIA labels
-- **Search Engine**: Clean URLs and proper sitemap structure
+   Create a `.env.local` file in the project root (no `.env.example` is tracked in the repository):
 
-### 📱 Technical SEO
-- **Responsive Design**: Mobile-first indexing friendly
-- **Fast Loading**: Optimized images and fonts
-- **Clean URLs**: Semantic routing structure
-- **HTTPS Security**: Secure connection for all users
-- **Browser Compatibility**: Modern browser optimization
+   ```env
+   GROQ_API_KEY=your_groq_api_key
+   RESEND_API_KEY=your_resend_api_key
+   ```
 
-## � Developer Experience
+4. **Start the development server**
 
-### 🛠️ Development Setup
-```bash
-# Clone the repository
-git clone https://github.com/khankadir193/Portfolio-Next-Js.git
-cd Portfolio-Next-Js
+   ```bash
+   npm run dev
+   ```
 
-# Install dependencies
-npm install
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-# Start development server
-npm run dev
-```
+### Available Scripts
 
-### 📦 Key Dependencies
-- **Next.js 16.2.1**: React framework with App Router
-- **React 19.2.4**: UI library with hooks
-- **Material-UI 7.3.9**: Component library
-- **@mui/icons-material**: Icon library
-- **TypeScript**: Type safety (optional)
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the Next.js development server. |
+| `npm run build` | Creates an optimized production build. |
+| `npm start` | Runs the production server (after `npm run build`). |
+| `npm run lint` | Runs ESLint (`eslint-config-next/core-web-vitals`). |
 
-### 🎨 Custom Components
-- **Reusable Components**: Modular and maintainable code
-- **CSS Modules**: Scoped styling for isolation
-- **Animation Library**: Custom keyframes and transitions
-- **Responsive Grid**: Adaptive layout system
-- **Professional Styling**: Consistent design system
+## Environment Variables
 
-## � Deployment & Performance
+| Name | Purpose | Required |
+| --- | --- | --- |
+| `GROQ_API_KEY` | Authenticates `groq-sdk` requests in `POST /api/assistant`. | Required for AI Assistant (`503` if missing) |
+| `RESEND_API_KEY` | Authenticates `resend` email sending in `POST /api/contact`. | Required for Contact Form (`503` if missing) |
 
-### 📊 Performance Metrics
-- **Lighthouse Score**: 95+ across all categories
-- **Core Web Vitals**: Optimized for user experience
-- **Bundle Size**: Optimized with code splitting
-- **Loading Speed**: Sub-2 second initial load
-- **Mobile Performance**: Touch-optimized interactions
+> Never commit `.env.local` or secret keys. Both variables are read exclusively on the server inside [`app/api/`](app/api/).
 
-### 🌐 Deployment Ready
-- **Vercel Optimized**: Ready for one-click deployment
-- **Netlify Compatible**: Static export support
-- **Environment Variables**: Secure configuration management
-- **Build Optimization**: Production-ready optimizations
-- **SEO Ready**: Search engine optimized
+## Deployment (Vercel)
 
-## 📞 Contact & Social
+1. Push the repository to GitHub.
+2. Import the project in [Vercel](https://vercel.com/new) (framework preset: **Next.js**).
+3. Add `GROQ_API_KEY` and `RESEND_API_KEY` under **Project Settings → Environment Variables**.
+4. Deploy. For production contact emails from your own domain, update the `from` address in [`app/api/contact/route.js`](app/api/contact/route.js) to a domain verified in your Resend account.
 
-### 🔗 Social Profiles
-- **LinkedIn**: [https://www.linkedin.com/in/abdul-kadir-pathan5439/](https://www.linkedin.com/in/abdul-kadir-pathan5439/)
-- **GitHub**: [https://github.com/khankadir193](https://github.com/khankadir193)
+## Customization
+
+- **Portfolio Content**: Edit [`app/data/projectsData.js`](app/data/projectsData.js), [`app/data/experiencesData.js`](app/data/experiencesData.js), [`app/data/skillsData.js`](app/data/skillsData.js), [`app/data/educationData.js`](app/data/educationData.js), and [`app/About.js`](app/About.js). Keep `PORTFOLIO_CONTEXT` in [`app/api/assistant/route.js`](app/api/assistant/route.js) in sync so the AI assistant reflects any updates.
+- **Theme Tokens**: Adjust colors, spacing, typography, and radii in `:root`, `[data-theme="dark"]`, and `[data-theme="light"]` inside [`app/globals.css`](app/globals.css).
+- **Resume PDF**: Replace [`public/cv/Kadir-CV.pdf`](public/cv/Kadir-CV.pdf) (or update the `href` / `download` paths in [`app/Navbar.js`](app/Navbar.js), [`app/About.js`](app/About.js), and [`app/sections/ContactSection.js`](app/sections/ContactSection.js) if renaming the file).
+- **Site URL & Metadata**: Update `SITE_URL` and metadata fields in [`app/layout.js`](app/layout.js).
+
+## Author & Contact
+
+**Abdul Kadir Khan** — Frontend Developer
+
+- **LinkedIn**: [linkedin.com/in/abdul-kadir-pathan5439](https://www.linkedin.com/in/abdul-kadir-pathan5439/)
+- **GitHub**: [github.com/khankadir193](https://github.com/khankadir193)
 - **Email**: [abdulkadirk059@gmail.com](mailto:abdulkadirk059@gmail.com)
 
-### 📥 Resume Download
-- **PDF Resume**: Available for download in multiple sections
-- **Direct Link**: `/cv/Kadir-CV.pdf` for easy access
-- **Professional Format**: Well-structured resume with contact info
-- **Always Accessible**: Download buttons in navbar, hero, and contact sections
+## License
 
-## 🎨 Design Philosophy
-
-### 🎯 Professional Standards
-- **Consistency**: Unified design language across all sections
-- **Accessibility**: WCAG 2.1 AA compliance
-- **Performance**: Optimized for speed and user experience
-- **Responsive**: Mobile-first design approach
-- **Modern**: Latest web technologies and best practices
-
-### 🌟 Visual Excellence
-- **Cyan Theme**: Professional `#00d4ff` color scheme
-- **Glassmorphism**: Modern blur and transparency effects
-- **Advanced Animations**: Smooth, purposeful interactions
-- **Typography**: Optimized font rendering and hierarchy
-- **Visual Hierarchy**: Clear content organization
-
----
-
-## 📞 Connect With Me
-
-**🌐 [Live Portfolio](https://your-portfolio-url.com)** | 
-**📧 [Email](mailto:abdulkadirk059@gmail.com)** | 
-**💼 [LinkedIn](https://www.linkedin.com/in/abdul-kadir-pathan5439/)** | 
-**🐙 [GitHub](https://github.com/khankadir193)**
-
----
-
-*Built with ❤️ using Next.js 16, React 19, and modern web technologies*
+Licensed under the [MIT License](LICENSE).
