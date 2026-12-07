@@ -177,7 +177,7 @@
 
 .portraitImage {
   object-fit: cover;
-  object-position: 56% top;
+  object-position: center top;
 }
 
 .statsRow {

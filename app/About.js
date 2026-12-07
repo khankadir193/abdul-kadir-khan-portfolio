@@ -85,11 +85,11 @@ export default function About() {
             <div className={styles.portraitWrap}>
               <div className={styles.portraitFrame}>
                 <Image
-                  src="/kadir.jpeg"
+                  src="/kadir.png"
                   alt="Abdul Kadir Khan"
                   fill
                   sizes="(max-width: 768px) 180px, 240px"
-                  priority
+                  preload
                   className={styles.portraitImage}
                 />
               </div>
