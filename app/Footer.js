@@ -16,7 +16,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <p className={styles.copy}>
-          © {currentYear} Abdul Kadir Khan · Frontend Engineer
+          © {currentYear} Abdul Kadir Khan · Frontend Engineer (React.js)
         </p>
 
         <nav className={styles.nav} aria-label="Footer navigation">

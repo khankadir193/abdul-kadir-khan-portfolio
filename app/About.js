@@ -5,10 +5,10 @@ import MotionSection from './components/MotionSection';
 import styles from './About.module.css';
 
 const STATS = [
-  { value: '4+ years', label: 'Frontend engineering' },
-  { value: '10M+ downloads', label: 'StreamKar platform' },
-  { value: 'Top 30%', label: 'of 2,989 participants' },
-  { value: '2 full-stack apps', label: 'InsightAI & AI Help Desk' },
+  { value: '4+ years', label: 'React.js frontend experience' },
+  { value: '10M+ downloads', label: 'StreamKar platform context' },
+  { value: 'Top 30%', label: 'of 2,989 in Codex Hackathon' },
+  { value: '2 independent apps', label: 'InsightAI & AI Help Desk' },
 ];
 
 export default function About() {
@@ -28,11 +28,11 @@ export default function About() {
               </h1>
 
               <p className={styles.role}>
-                Frontend Engineer · React.js, JavaScript, Next.js &amp; TypeScript
+                Frontend Engineer | React.js | JavaScript | Next.js
               </p>
 
               <p className={styles.statement}>
-                Frontend Engineer with 4+ years building React.js fintech, streaming, and SaaS apps, plus full-stack Node.js, PostgreSQL, and Groq AI projects.
+                Frontend Engineer with 4+ years building production React applications, reusable components, REST APIs, state management, and performance-optimized UIs—starting at Unifo, scaling live-streaming modules for StreamKar at Melot Technologies, and engineering financial workflows at FugetronCorp. Expanded independently into full-stack SaaS and AI apps using Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.
               </p>
 
               <div className={styles.ctaRow}>

@@ -103,7 +103,7 @@ export default function ContactSection() {
       <MotionSection>
         <SectionTitle
           id="contact-heading"
-          subtitle="Open to frontend and full-stack engineering roles. Feel free to reach out."
+          subtitle="Open to React.js Frontend Engineer roles (4+ years) and product-focused teams. Feel free to reach out."
         >
           Contact
         </SectionTitle>

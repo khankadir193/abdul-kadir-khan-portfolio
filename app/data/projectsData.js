@@ -1,14 +1,13 @@
-// Projects data
+// Projects data (Independent projects outside employment)
 export const projectsData = [
   {
-    title: 'InsightAI, Multi-Tenant SaaS Analytics Dashboard',
+    title: 'InsightAI – Multi-Tenant SaaS Analytics Dashboard',
     featured: true,
     description:
-      'Multi-tenant SaaS analytics dashboard with Supabase Row Level Security (RLS), authentication, RBAC, team invitations, 3 subscription tiers, and Recharts visualizations.',
+      'Built a multi-tenant React SaaS dashboard using Redux Toolkit, React Query, Tailwind CSS, Recharts, Supabase, and PostgreSQL.',
     highlights: [
-      'Multi-tenant data isolation with Supabase Row Level Security (RLS), protecting each company’s data.',
-      'Authentication, RBAC, team invitations, and 3 subscription tiers: Trial, Pro, and Enterprise.',
-      '5 reusable modules, including analytics, notifications, and AI-powered insights, with Recharts visualizations.',
+      'Implemented authentication, RBAC, team invitations, and subscription tiers backed by Supabase Row Level Security (RLS) for strict multi-tenancy.',
+      'Built Recharts analytics dashboards and activity logs with Redux Toolkit client state and React Query caching.',
     ],
     technologies: ['React.js', 'Redux Toolkit', 'React Query', 'Supabase'],
     link: 'https://ai-dasboard.vercel.app/',
@@ -16,10 +15,14 @@ export const projectsData = [
     period: '2026',
   },
   {
-    title: 'AI Help Desk, Full-Stack Support Platform',
+    title: 'AI Help Desk – Full-Stack Support Platform',
     description:
-      'Ticket management, comments, and status tracking with role-based workflows for Admin, Agent, and Customer; session-based authentication and REST APIs with Node.js and Express.js in PostgreSQL; Groq AI for ticket classification, priority suggestions, response drafting, and conversation summarization.',
-    technologies: ['React.js', 'Node.js', 'PostgreSQL', 'Groq AI'],
+      'Engineered an independent full-stack support platform in React and React Query with Node.js, Express.js, PostgreSQL, and Groq AI.',
+    highlights: [
+      'Implemented session authentication and role-based access across ticket workflows, assignment, comments, and status history.',
+      'Built Express.js REST APIs and Groq AI integration for ticket classification, priority suggestions, response drafting, and summaries.',
+    ],
+    technologies: ['React.js', 'React Query', 'Node.js', 'PostgreSQL'],
     link: 'https://ai-help-desk-frontend-ten.vercel.app/',
     github: 'https://github.com/khankadir193/ai-help-desk-frontend',
     period: '2026',
@@ -27,7 +30,7 @@ export const projectsData = [
   {
     title: 'Portfolio Website',
     description:
-      'Responsive developer portfolio in React.js and Styled Components with modular architecture and clean navigation.',
+      'Earlier React.js developer portfolio built independently with Styled Components and CSS3.',
     technologies: ['React.js', 'JavaScript', 'Styled Components', 'CSS3'],
     link: 'https://abdulkadirkhan786.netlify.app/',
     period: 'Aug 2023 – Oct 2023',
@@ -35,7 +38,7 @@ export const projectsData = [
   {
     title: 'Fitness App',
     description:
-      'Workout guidance app with categorized exercises, target muscle filtering, and third-party exercise API integration.',
+      'Exercise discovery web app built with React.js, Redux, Material UI, and RapidAPI search filtering.',
     technologies: ['React.js', 'Redux', 'Material UI', 'RapidAPI'],
     link: 'http://liftlifefitness.netlify.app/',
     period: 'Jun 2023 – Jul 2023',
@@ -43,7 +46,7 @@ export const projectsData = [
   {
     title: 'Quiz Application',
     description:
-      'Interactive React.js quiz covering basic and advanced concepts with instant scoring and Redux state management.',
+      'Interactive React.js and Redux quiz application with topic-based scoring and Bootstrap layout.',
     technologies: ['React.js', 'Redux', 'JavaScript', 'Bootstrap'],
     link: 'https://reactbrainchallenges.netlify.app/',
     period: 'Jun 2023 – Jul 2023',

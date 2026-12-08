@@ -10,7 +10,7 @@ export default function ExperienceSection() {
       <MotionSection>
         <SectionTitle
           id="experience-heading"
-          subtitle="4+ years shipping production React and full-stack web applications."
+          subtitle="4+ years of professional React.js frontend engineering, plus independent full-stack development."
         >
           Experience
         </SectionTitle>

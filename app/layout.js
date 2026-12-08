@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import ClientProviders from './ClientProviders';
+import InlineScript from './components/InlineScript';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -20,9 +21,9 @@ const SITE_URL = 'https://abdulkadir-khan.vercel.app';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Abdul Kadir Khan — Frontend Engineer',
+  title: 'Abdul Kadir Khan — Frontend Engineer | React.js | JavaScript | Next.js',
   description:
-    'Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.',
+    'Frontend Engineer with 4+ years of professional React.js and JavaScript experience across fintech and live-streaming platforms, plus independent full-stack SaaS and AI projects with Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.',
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
@@ -42,16 +43,16 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: SITE_URL,
-    title: 'Abdul Kadir Khan — Frontend Engineer',
+    title: 'Abdul Kadir Khan — Frontend Engineer | React.js | JavaScript | Next.js',
     description:
-      'Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.',
+      'Frontend Engineer with 4+ years of professional React.js and JavaScript experience across fintech and live-streaming platforms, plus independent full-stack SaaS and AI projects with Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.',
     siteName: 'Abdul Kadir Khan Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Abdul Kadir Khan — Frontend Engineer',
+    title: 'Abdul Kadir Khan — Frontend Engineer | React.js | JavaScript | Next.js',
     description:
-      'Frontend Engineer with 4+ years of React.js experience across fintech, live-streaming and SaaS products. Builds full-stack apps with Node.js, Express and PostgreSQL, including an AI help desk powered by Groq.',
+      'Frontend Engineer with 4+ years of professional React.js and JavaScript experience across fintech and live-streaming platforms, plus independent full-stack SaaS and AI projects with Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.',
   },
 };
 
@@ -73,7 +74,7 @@ export default function RootLayout({ children }) {
     >
       <head>
         <meta name="theme-color" content="#09090b" />
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <InlineScript html={themeInitScript} />
       </head>
       <body>
         <ClientProviders>

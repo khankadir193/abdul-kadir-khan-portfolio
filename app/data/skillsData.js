@@ -1,36 +1,45 @@
 // Skills data
 export const skillsData = {
-  frontend: [
-    'JavaScript (ES6+)',
-    'TypeScript',
+  frontendEngineering: [
     'React.js',
-    'Next.js',
+    'JavaScript (ES6+)',
+    'React Router',
+    'Next.js (Basic)',
+    'TypeScript (Basic)',
+  ],
+  stateManagement: [
     'Redux Toolkit',
     'React Query',
-    'React Router',
     'Context API',
+    'Redux',
+  ],
+  uiDevelopment: [
     'HTML5',
     'CSS3',
+    'Material UI',
+    'Tailwind CSS',
+    'Recharts',
   ],
-  backend: [
-    'Node.js',
-    'Express.js',
+  backendDatabase: [
     'REST APIs',
-    'PostgreSQL',
     'Supabase',
-    'Groq API',
+    'Node.js (Basic)',
+    'Express.js (Basic)',
+    'PostgreSQL (Basic)',
   ],
-  software: [
+  aiIntegration: [
+    'Groq API',
+    'Cursor',
+    'Claude',
+  ],
+  toolsDevelopment: [
     'Git',
     'GitHub',
     'Vite',
+    'Axios',
     'Jest',
     'ESLint',
     'Prettier',
     'Chrome DevTools',
-    'Tailwind CSS',
-    'Material UI',
-    'Cursor',
-    'Claude',
   ],
 };

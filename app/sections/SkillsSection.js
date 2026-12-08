@@ -1,4 +1,4 @@
-import { Code2, Server, Wrench } from 'lucide-react';
+import { Code2, Layers, Layout, Server, Sparkles, Wrench } from 'lucide-react';
 import { SectionTitle, TechTag } from '../SectionComponents';
 import MotionSection from '../components/MotionSection';
 import { skillsData } from '../data/skillsData';
@@ -6,17 +6,18 @@ import styles from './SkillsSection.module.css';
 
 const PRIMARY_SKILLS = new Set([
   'React.js',
-  'Next.js',
-  'TypeScript',
   'JavaScript (ES6+)',
-  'Node.js',
-  'PostgreSQL',
+  'Redux Toolkit',
+  'React Query',
 ]);
 
 const SKILL_CATEGORIES = [
-  { title: 'Frontend', skills: skillsData.frontend.slice(0, 8), Icon: Code2 },
-  { title: 'Backend', skills: skillsData.backend.slice(0, 8), Icon: Server },
-  { title: 'Tools', skills: skillsData.software.slice(0, 8), Icon: Wrench },
+  { title: 'Frontend Engineering', skills: skillsData.frontendEngineering, Icon: Code2 },
+  { title: 'State Management', skills: skillsData.stateManagement, Icon: Layers },
+  { title: 'UI Development', skills: skillsData.uiDevelopment, Icon: Layout },
+  { title: 'Backend & Database', skills: skillsData.backendDatabase, Icon: Server },
+  { title: 'AI Integration', skills: skillsData.aiIntegration, Icon: Sparkles },
+  { title: 'Tools & Development', skills: skillsData.toolsDevelopment, Icon: Wrench },
 ];
 
 export default function SkillsSection() {
@@ -25,7 +26,7 @@ export default function SkillsSection() {
       <MotionSection>
         <SectionTitle
           id="skills-heading"
-          subtitle="Core technologies used across production frontend and full-stack projects."
+          subtitle="Core React.js and JavaScript engineering skills, paired with state management, UI, backend, and AI tooling."
         >
           Skills
         </SectionTitle>

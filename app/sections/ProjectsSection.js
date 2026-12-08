@@ -60,9 +60,9 @@ export default function ProjectsSection() {
       <MotionSection>
         <SectionTitle
           id="projects-heading"
-          subtitle="Selected full-stack and frontend applications."
+          subtitle="Full-stack SaaS and AI applications built independently outside employment."
         >
-          Projects
+          Independent Projects
         </SectionTitle>
 
         <div className={styles.stack}>
@@ -79,7 +79,7 @@ export default function ProjectsSection() {
                 <div className={styles.cardTop}>
                   <div className={styles.featuredMeta}>
                     <span className={styles.featuredBadge}>
-                      {proj.featured ? 'Featured Project' : 'Full-Stack Project'}
+                      {proj.featured ? 'Independent · Featured' : 'Independent · Full-Stack'}
                     </span>
                     <span className={styles.period}>{proj.period}</span>
                   </div>
@@ -115,7 +115,7 @@ export default function ProjectsSection() {
           {/* More Projects — compact row */}
           {moreProjects.length > 0 && (
             <div className={styles.moreBlock}>
-              <h3 className={styles.moreHeading}>More projects</h3>
+              <h3 className={styles.moreHeading}>Earlier independent projects</h3>
               <div className={styles.moreGrid}>
                 {moreProjects.map((proj) => (
                   <article key={proj.title} className={styles.compactCard}>
