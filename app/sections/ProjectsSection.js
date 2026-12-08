@@ -60,7 +60,7 @@ export default function ProjectsSection() {
       <MotionSection>
         <SectionTitle
           id="projects-heading"
-          subtitle="Full-stack SaaS and AI applications built independently outside employment."
+          subtitle="Independent full-stack SaaS and AI products built outside formal employment."
         >
           Independent Projects
         </SectionTitle>

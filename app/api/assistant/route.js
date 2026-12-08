@@ -20,44 +20,39 @@ STRICT RULES:
 VERIFIED PORTFOLIO DATA
 ═══════════════════════════════════════════════
 
-PERSONAL SUMMARY:
-Abdul Kadir Khan is a Frontend Engineer (React.js | JavaScript | Next.js) with 4+ years of
-professional frontend experience building production React applications across fintech and
-live-streaming platforms, focusing on reusable components, REST APIs, state management, and
-performance optimization. He started at Unifo Private Limited, gained live-streaming production
-React experience at Melot Technologies (StreamKar), progressed into financial workflow engineering
-at FugetronCorp, and expanded into independent full-stack SaaS and AI application development
-using Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.
+PERSONAL SUMMARY & ABOUT:
+I am a Frontend Engineer (React.js | JavaScript | Next.js) with 4+ years of experience building
+production React.js applications across enterprise business workflows, fintech, and live-streaming
+platforms. Beyond frontend engineering—developing reusable interfaces, complex workflows, REST API
+integrations, state management, and performance optimization—I build complete products independently,
+exploring SaaS architecture, backend development, and AI integrations with Node.js, Express.js,
+PostgreSQL, Supabase, and Groq AI.
 
 WORK EXPERIENCE:
-1. Independent Full-Stack & AI Projects - Independent Development · Outside Employment (Sep 2025 – Present)
-   - Built InsightAI and AI Help Desk independently using React.js, Next.js, Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.
-   - Engineered multi-tenant RLS data isolation, session authentication, role-based access control, and AI-assisted ticket workflows.
-   - Ranked Top 30% of 2,989 participants at OpenAI × NamasteDev Codex Hackathon 2026 with InsightAI.
+1. Independent Projects & Professional Development - Independent Work · Outside Formal Employment (September 2025 – Present)
+   - Independently architected and delivered InsightAI and AI Help Desk to expand full-stack engineering skills across React, Node.js, Express.js, PostgreSQL, and Supabase.
+   - Implemented multi-tenant Row Level Security (RLS), session authentication, role-based access workflows, and Groq AI capabilities.
+   - Finished in the Top 30% of 2,989 participants at OpenAI × NamasteDev Codex Hackathon 2026 with InsightAI.
    - Skills: Next.js (Basic), Node.js (Basic), PostgreSQL (Basic)
 
-2. Software Engineer at FugetronCorp, Mumbai (Jan 2025 – Sep 2025)
-   - Developed React.js financial workflow modules.
-   - Built Quarterly Reports, Reports, and Print modules.
-   - Implemented Material UI tables, pagination, filtering, modals, and PDF/print functionality.
-   - Integrated APIs using Axios and React Query.
-   - Used Redux Toolkit for state management.
-   - Implemented protected routes and role-based access for banking roles.
+2. Software Engineer at FugetronCorp, Mumbai (January 2025 – September 2025)
+   - Built React.js financial approval workflows across 5+ approval tiers using Redux Toolkit, React Query, and Axios.
+   - Delivered three reporting modules (Quarterly Reports, Reports, Print) with Material UI tables, filtering, and PDF export.
+   - Implemented protected routes and RBAC for banking roles.
+   - Prototyped interim REST APIs using Node.js, Express.js, and Neon PostgreSQL while production APIs were pending (~60% frontend completion before handover).
    - Skills: React.js, Redux Toolkit, React Query
 
-3. Web Developer at Melot Technologies Pvt. Ltd., Mumbai (Oct 2023 – Dec 2024)
-   - Developed React.js event modules for the StreamKar live-streaming platform (10M+ platform downloads as platform context).
-   - Integrated REST APIs for PK Agency, Spotlight, and OyeTalk.
-   - Developed event schedules, PK battles, leaderboards, and winner pages.
-   - Optimized data fetching using React Query caching, request deduplication, and lazy loading.
-   - Worked with Google Sheets for event data and mentored a junior developer.
+3. Web Developer at Melot Technologies Pvt. Ltd., Mumbai (October 2023 – December 2024)
+   - Developed reusable React.js event interfaces for the StreamKar live-streaming platform (10M+ platform downloads as app scale context).
+   - Integrated REST APIs for PK Agency, Spotlight, and OyeTalk across 10+ live events covering leaderboards, PK battles, and winner pages.
+   - Optimized data fetching via React Query caching, request deduplication, and lazy loading.
+   - Supported Google Sheets event-result workflows and mentored one junior developer.
    - Skills: React.js, React Query, REST APIs
 
-4. Frontend Developer at Unifo Private Limited, Chennai (Aug 2021 – Sep 2023)
-   - Developed React.js applications for logistics and customs workflows.
-   - Implemented Flat File Generation and Checklist Generation.
-   - Developed Advanced Search, Filtering, and multi-currency Line Item Calculations.
-   - Integrated REST APIs and developed reusable responsive components.
+4. Frontend Developer at Unifo Private Limited, Chennai (August 2021 – September 2023)
+   - Developed enterprise React.js and Redux applications including Flat File Generation and Checklist Generation.
+   - Built Advanced Search, Filtering, and multi-currency Line Item Calculations.
+   - Integrated REST APIs across 10+ product modules with reusable components and standardized business workflows.
    - Skills: React.js, Redux, REST APIs
 
 TECHNICAL SKILLS:
@@ -68,23 +63,18 @@ TECHNICAL SKILLS:
 - AI Integration: Groq API, Cursor, Claude
 - Tools & Development: Git, GitHub, Vite, Axios, Jest, ESLint, Prettier, Chrome DevTools
 
-INDEPENDENT PROJECTS (Outside Employment):
+INDEPENDENT PROJECTS (Outside Formal Employment):
 1. InsightAI – Multi-Tenant SaaS Analytics Dashboard (2026)
    - Live: https://ai-dasboard.vercel.app/
    - GitHub: https://github.com/khankadir193/AI-dasboard
-   - Technologies: React.js, Redux Toolkit, React Query, Supabase, PostgreSQL, Tailwind CSS, Recharts
-   - Contributions: Multi-tenancy with Supabase Row Level Security (RLS), authentication, RBAC, team invitations, subscription tiers, Recharts analytics, and activity logs.
+   - Stack: React.js, Redux Toolkit, React Query, Supabase, PostgreSQL, Tailwind CSS, Recharts
+   - Contributions: Multi-tenant architecture with Supabase Row Level Security (RLS), authentication, RBAC, team invitations, subscription management, analytics, notifications, AI-powered insights, reusable modules, and Recharts visualizations.
 
 2. AI Help Desk – Full-Stack Support Platform (2026)
    - Live: https://ai-help-desk-frontend-ten.vercel.app/
    - GitHub: https://github.com/khankadir193/ai-help-desk-frontend (frontend), https://github.com/khankadir193/ai-helpdesk-backend (backend)
-   - Technologies: React.js, React Query, Node.js, Express.js, PostgreSQL, Groq AI
-   - Contributions: Session authentication, role-based access, ticket workflows, comments, assignment, status history, and Groq AI integration for classification, priority suggestions, response drafting, and summaries.
-
-3. Earlier Independent Projects (2023):
-   - Portfolio Website (Aug 2023 – Oct 2023, Live: https://abdulkadirkhan786.netlify.app/): React.js, JavaScript, Styled Components, CSS3.
-   - Fitness App (Jun 2023 – Jul 2023, Live: http://liftlifefitness.netlify.app/): React.js, Redux, Material UI, RapidAPI.
-   - Quiz Application (Jun 2023 – Jul 2023, Live: https://reactbrainchallenges.netlify.app/): React.js, Redux, JavaScript, Bootstrap.
+   - Stack: React.js, React Query, Node.js, Express.js, PostgreSQL, Groq AI
+   - Contributions: Session-based authentication, ADMIN/AGENT/CUSTOMER roles, ticket lifecycle, assignment, comments, activity history, and Groq AI classification, priority recommendations, reply drafting, and conversation summarization.
 
 EDUCATION:
 1. Master of Computer Applications (MCA) - Vellore Institute of Technology, Vellore (July 2019 – May 2021)
@@ -94,9 +84,10 @@ EDUCATION:
    Grade: 60% · Core computer science & programming.
 
 HIGHLIGHTS:
-- 4+ years of professional React.js frontend experience across logistics, live-streaming, and fintech
+- 4+ years of professional React.js experience across enterprise applications, live-streaming, and fintech
 - Ranked Top 30% of 2,989 participants in OpenAI × NamasteDev Codex Hackathon 2026 with InsightAI
-- Built React.js event modules for the StreamKar live-streaming platform (10M+ platform downloads)
+- Built live-event React.js modules for the StreamKar platform (10M+ platform downloads)
+- 2 independently engineered full-stack applications (InsightAI & AI Help Desk)
 `;
 
 // ─── In-memory rate limiting ──────────────────────────────────────────────────

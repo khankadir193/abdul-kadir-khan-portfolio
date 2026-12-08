@@ -23,7 +23,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'Abdul Kadir Khan — Frontend Engineer | React.js | JavaScript | Next.js',
   description:
-    'Frontend Engineer with 4+ years of professional React.js and JavaScript experience across fintech and live-streaming platforms, plus independent full-stack SaaS and AI projects with Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.',
+    'Frontend Engineer with 4+ years of experience building production React.js applications across fintech and live-streaming domains, expanding into full-stack SaaS and AI applications with Node.js, PostgreSQL, and Supabase.',
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
@@ -45,14 +45,14 @@ export const metadata = {
     url: SITE_URL,
     title: 'Abdul Kadir Khan — Frontend Engineer | React.js | JavaScript | Next.js',
     description:
-      'Frontend Engineer with 4+ years of professional React.js and JavaScript experience across fintech and live-streaming platforms, plus independent full-stack SaaS and AI projects with Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.',
+      'Frontend Engineer with 4+ years of experience building production React.js applications across fintech and live-streaming domains, expanding into full-stack SaaS and AI applications with Node.js, PostgreSQL, and Supabase.',
     siteName: 'Abdul Kadir Khan Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Abdul Kadir Khan — Frontend Engineer | React.js | JavaScript | Next.js',
     description:
-      'Frontend Engineer with 4+ years of professional React.js and JavaScript experience across fintech and live-streaming platforms, plus independent full-stack SaaS and AI projects with Node.js, Express.js, PostgreSQL, Supabase, and Groq AI.',
+      'Frontend Engineer with 4+ years of experience building production React.js applications across fintech and live-streaming domains, expanding into full-stack SaaS and AI applications with Node.js, PostgreSQL, and Supabase.',
   },
 };
 
